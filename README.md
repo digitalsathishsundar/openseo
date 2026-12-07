@@ -381,6 +381,24 @@ node --test test/
 No test dependencies. The rubric, the rendering checks, sitemap sampling and
 config precedence are all covered.
 
+## Where this came from
+
+These checks were written for [Funding Library](https://www.fundinglibrary.online),
+a prop-trading-firm comparison site, where they run against ~230 URLs on every
+deploy. They are extracted here because the checks themselves have nothing to do
+with that subject matter — a canonical tag that points at a redirect, a title
+that renders only after JavaScript, a sitemap full of URLs Google has never
+crawled, are everyone's problems.
+
+A couple of the thresholds carry that origin: `wordCountPass` defaults to 1,500
+because that site's guides are long-form, and `onPage.include` defaults to
+`/blog/`. Both are config — change them and nothing else cares.
+
+## Contributing
+
+Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Bug reports are most useful with the command you ran and the output you got.
+
 ## License
 
 MIT, © Sathish Sundar. See [LICENSE](LICENSE).
