@@ -1,0 +1,24 @@
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Your own resolved config — the example file is the one that gets committed.
+openseo.config.json
+
+# Credentials. Nothing credential-shaped belongs in this repo.
+.env
+.env.*
+*.pem
+*-service-account*.json
+gcp-*.json
+application_default_credentials.json
+
+# Report output
+*.log
+seo-report.json
+openseo-out/
+
+.DS_Store
+.idea/
+.vscode/

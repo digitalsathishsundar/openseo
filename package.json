@@ -1,0 +1,49 @@
+{
+  "name": "@sathishsundar/openseo",
+  "version": "0.1.0",
+  "description": "Four SEO checks you can run from a terminal or a CI job: an on-page rubric, a no-JavaScript rendering audit, Google Search Console index coverage, and IndexNow submission.",
+  "license": "MIT",
+  "author": "Sathish Sundar",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "openseo": "bin/openseo.mjs",
+    "openseo-on-page": "bin/openseo-on-page.mjs",
+    "openseo-rendering": "bin/openseo-rendering.mjs",
+    "openseo-search-console": "bin/openseo-search-console.mjs",
+    "openseo-indexnow": "bin/openseo-indexnow.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "openseo.config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "seo",
+    "search-console",
+    "indexnow",
+    "sitemap",
+    "canonical",
+    "technical-seo",
+    "cli"
+  ],
+  "scripts": {
+    "openseo": "node bin/openseo.mjs",
+    "test": "node --test test/"
+  },
+  "optionalDependencies": {
+    "google-auth-library": "^9.15.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/digitalsathishsundar/openseo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/digitalsathishsundar/openseo/issues"
+  },
+  "homepage": "https://github.com/digitalsathishsundar/openseo#readme"
+}

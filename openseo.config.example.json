@@ -1,0 +1,42 @@
+{
+  "siteUrl": "https://www.example.com/",
+
+  "searchConsole": {
+    "siteUrl": "https://www.example.com/",
+    "quotaProjectId": "my-gcp-project-id",
+    "sampleSize": 12,
+    "performanceDays": 28,
+    "performanceRowLimit": 20,
+    "requestDelayMs": 150
+  },
+
+  "indexnow": {
+    "keyDir": "public",
+    "sinceDays": 2
+  },
+
+  "rendering": {
+    "baseUrl": "http://localhost:3000",
+    "sampleSize": 3,
+    "minMetaDescriptionLength": 50,
+    "noindexChecks": [
+      { "path": "/search?q=example", "expectStatus": 200 },
+      { "path": "/this-page-does-not-exist", "expectStatus": 404 }
+    ]
+  },
+
+  "onPage": {
+    "include": ["/blog/"],
+    "thresholds": {
+      "wordCountPass": 1500,
+      "wordCountWarn": 800,
+      "metaDescriptionMin": 120,
+      "metaDescriptionMax": 160,
+      "titleMax": 65,
+      "minSubheadings": 4,
+      "maxParagraphWords": 150,
+      "minInternalLinks": 3,
+      "minImagesWithAlt": 1
+    }
+  }
+}
